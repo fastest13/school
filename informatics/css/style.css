@@ -402,3 +402,13 @@ html.cookie-blocked body { overflow: hidden; }
 @media print {
   .cookie-banner, .cookie-refused { display: none !important; }
 }
+
+.subjects-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--accent);
+  font-size: .85rem;
+  text-underline-offset: 3px;
+}
+.site-header .subjects-link { color: #fff; }

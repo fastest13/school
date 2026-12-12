@@ -523,3 +523,13 @@ html.cookie-blocked body { overflow: hidden; }
   body[data-page="pamyatka"] .memo-dates { margin-bottom: 4px; }
   body[data-page="pamyatka"] .memo-foot { font-size: 9pt; }
 }
+
+.subjects-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--accent);
+  font-size: .85rem;
+  text-underline-offset: 3px;
+}
+.site-header .subjects-link { color: #fff; }

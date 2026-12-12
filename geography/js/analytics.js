@@ -3,7 +3,8 @@
 (function (root) {
   'use strict';
 
-  var METRIKA_ID = 114222148; // номер счётчика Яндекс Метрики; 0 — выключено
+  var METRIKA_ID = 0; // 0 — выключено. ID должен совпадать во всех пяти файлах analytics.js.
+  const SUBJECT = 'geography';
   var CONSENT_KEY = 'cookieConsent';
   var App = root.App = root.App || {};
 
@@ -62,7 +63,9 @@
 
   App.track = function (goal, params) {
     if (!active) return;
-    try { root.ym(METRIKA_ID, 'reachGoal', goal, params); } catch (e) { /* аналитика не должна ломать сайт */ }
+    try {
+      root.ym(METRIKA_ID, 'reachGoal', goal, Object.assign({ subject: SUBJECT }, params));
+    } catch (e) { /* аналитика не должна ломать сайт */ }
   };
 
   App.resetConsent = function () {

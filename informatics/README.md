@@ -2,7 +2,7 @@
 
 Тренажёр по школьному учебнику информатики для 6 класса, §1–6: объекты, множества, системы. Термины и определения взяты из учебника.
 
-Открыть: https://fastest13.github.io/informatics-objects/
+Открыть: https://fastest13.github.io/school/informatics/
 
 ## Режимы
 

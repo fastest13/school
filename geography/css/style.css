@@ -509,3 +509,13 @@ html.cookie-blocked body { overflow: hidden; }
   /* до ответа кнопка невидима, но место занимает — карта не прыгает */
   .map-fit .map-chips .btn[hidden] { display: inline-flex !important; visibility: hidden; }
 }
+
+.subjects-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--accent);
+  font-size: .85rem;
+  text-underline-offset: 3px;
+}
+.site-header .subjects-link { color: #fff; }

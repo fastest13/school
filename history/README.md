@@ -2,7 +2,7 @@
 
 Тренажёр по школьному учебнику истории Средних веков (V–XV вв.): термины и даты.
 
-**Открыть:** https://fastest13.github.io/medieval-history/
+**Открыть:** https://fastest13.github.io/school/history/
 
 ## Режимы
 
