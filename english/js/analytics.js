@@ -3,7 +3,7 @@
 (function (root) {
   'use strict';
 
-  var METRIKA_ID = 0; // 0 — выключено. ID должен совпадать во всех пяти файлах analytics.js.
+  var METRIKA_ID = 115049820; // 0 — выключено. ID должен совпадать во всех пяти файлах analytics.js.
   const SUBJECT = 'english';
   var CONSENT_KEY = 'cookieConsent';
   var App = root.App = root.App || {};
