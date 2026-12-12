@@ -1,0 +1,18 @@
+# Исходники учебника и заготовки — не публикуем
+.DS_Store
+*.HEIC
+src/
+source-jpg/
+_from-history/
+*-review.md
+terms-review.md
+tasks-review.md
+CLAUDE.md
+AGENTS.md
+images/original/
+# Оригиналы картинок из ChatGPT (история)
+history/images/Disappointed Knight with a Sigh.png
+history/images/Friendly Young Knight with Shield.png
+history/images/Joyful knight’s victory jump.png
+history/images/Knight's journey across medieval worlds.png
+history/images/Sad young knight hugging knees.png
