@@ -214,6 +214,7 @@ html.cookie-blocked body { overflow: hidden; }
 }
 
 .menu-card[data-subject="history"] .menu-picture { object-position: 12% 80%; }
+.menu-card[data-subject="history2"] .menu-picture { object-position: 18% 80%; }
 .menu-card[data-subject="geography"] .menu-picture { object-position: 20% 0; }
 .menu-card[data-subject="informatics"] .menu-picture { object-position: 24% 50%; }
 .menu-card[data-subject="english"] .menu-picture { object-position: 24% 50%; }
@@ -236,6 +237,7 @@ html.cookie-blocked body { overflow: hidden; }
 
 /* Прозрачные поля различаются. Центрируем силуэт и выравниваем ноги. */
 [data-subject="history"] .menu-boy img { --pose-x: -51%; --pose-y: 1.5%; --pose-fit: 1.98; }
+[data-subject="history2"] .menu-boy img { --pose-x: -46.8%; --pose-y: .8%; --pose-fit: 2.23; }
 [data-subject="geography"] .menu-boy img { --pose-x: -50%; --pose-y: 2.7%; --pose-fit: 2.33; }
 [data-subject="informatics"] .menu-boy img { --pose-x: -48.85%; --pose-y: 1.7%; --pose-fit: 2.98; }
 [data-subject="english"] .menu-boy img { --pose-x: -50%; --pose-y: .9%; --pose-fit: 2.42; }
